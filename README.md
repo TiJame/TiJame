@@ -4,7 +4,7 @@
 
 I lead industrial engineering and digital transformation projects end to end: opportunity analysis, as-is, to-be, process improvement, then digitalization with user interfaces, structured databases, RPA and automation.
 
-To keep up with how AI is changing internal development, I keep a hands-on lab: I design, build and run complete software products, with AI coding agents (Claude Code) writing the code under my specs, architecture decisions, reviews and tests.
+To keep up with how AI is changing internal development, I keep a hands-on lab: I design, build and run complete software products, with AI coding agents (Claude Code) writing the code under my specs, architecture decisions and reviews. I act as the product's own tester: every feature goes through hands-on usability and functional testing before it ships.
 
 > Source code is private. Below is what each product does and how it is built.
 
@@ -55,9 +55,19 @@ flowchart LR
     A[Discovery with real users] --> B[Lean process mapping]
     B --> C[Spec & sprint plan]
     C --> D[Monorepo architecture]
-    D --> E[Incremental delivery<br/>with acceptance tests]
-    E --> F[Production<br/>automated deploys, monitoring, backups]
+    D --> E[Incremental delivery]
+    E --> T[Hands-on testing<br/>usability · functional · edge cases]
+    T -- finds issues --> E
+    T -- explores a better way --> C
+    T --> F[Production<br/>automated deploys, monitoring, backups]
 ```
+
+### Testing is part of the design, not the end of it
+
+- **Usability testing:** I use every screen on real devices (Android emulator and phones, desktop and mobile web) the way a customer or field technician would, and redesign what feels slow or confusing.
+- **Functional testing:** each flow is tested end to end against acceptance criteria, including permissions, payments, notifications and error paths.
+- **Exploratory testing:** I try alternative ways to solve the same problem before settling on one, and keep the lessons in each project's documentation.
+- **Production feedback loop:** errors from apps and portals are captured in an internal error page, triaged and fixed in the next release.
 
 ## Background
 
